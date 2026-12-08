@@ -1,0 +1,14 @@
+name: demand-forecast
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+  # compiled packages: conda installs these more reliably than pip
+  - pandas
+  - pyarrow
+  - lightgbm
+  # everything else comes from pyproject.toml
+  - pip:
+      - -e .[dev]
